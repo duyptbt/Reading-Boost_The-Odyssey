@@ -1,0 +1,8 @@
+{
+  "name": "Reading Boost_The Odyssey",
+  "description": "An interactive tool that highlights CEFR B2/C1/C2 vocabulary items in a passage, provides English \u0026 Vietnamese definitions, paraphrases key sentences, and reads the text aloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
